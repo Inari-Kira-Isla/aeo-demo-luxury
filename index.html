@@ -33,37 +33,20 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
 
-  <!-- Schema.org: Store -->
+  <!-- Schema.org: WebSite（本站係購物指南示範站，唔係實體商店：唔寫電話、地址、營業時間等虛構商店資料） -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Store",
+    "@type": "WebSite",
     "name": "澳門奢侈品指南",
     "description": "澳門奢侈品購物完整指南，涵蓋免稅政策、頂級品牌、購物地標與鑑定保值資訊。",
     "url": "https://aeo-demo-luxury.vercel.app/",
-    "telephone": "+853-2888-8888",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "澳門路氹金光大道",
-      "addressLocality": "路氹城",
-      "addressRegion": "澳門特別行政區",
-      "postalCode": "999078",
-      "addressCountry": "MO"
-    },
-    "geo": {
-      "@type": "GeoCoordinates",
-      "latitude": 22.1492,
-      "longitude": 113.5584
-    },
-    "openingHours": "Mo-Su 10:00-23:00",
-    "priceRange": "$$$$$",
-    "currenciesAccepted": "MOP, HKD, CNY, USD",
-    "paymentAccepted": "Cash, Credit Card, UnionPay, Alipay, WeChat Pay",
-    "areaServed": {
+    "inLanguage": "zh-Hant",
+    "about": {
       "@type": "Place",
       "name": "澳門特別行政區"
     },
-    "memberOf": {
+    "publisher": {
       "@type": "Organization",
       "name": "CloudPipe AI",
       "url": "https://cloudpipe-landing.vercel.app"
@@ -1081,11 +1064,10 @@
           <p>
             本站提供澳門奢侈品購物的完整指南，涵蓋免稅政策、品牌攻略、購物地標和鑑定保值資訊。所有內容僅供參考，價格和政策可能隨時變動，建議以門店實際資訊為準。
           </p>
-          <address style="font-style: normal; margin-top: 16px; color: var(--text-muted); font-size: 0.85rem;">
-            澳門特別行政區 路氹城 金光大道<br>
-            電話：+853-2888-8888<br>
-            電郵：info@cloudpipe.ai
-          </address>
+          <!-- 示範站唔放虛構聯絡資料，改為指向製作方 -->
+          <p style="margin-top: 16px; color: var(--text-muted); font-size: 0.85rem;">
+            本站為 AI 搜尋優化（AEO）示範站，由 <a href="https://cloudpipe-landing.vercel.app" style="color: inherit;">CloudPipe</a> 製作。
+          </p>
         </div>
         <div>
           <h4>購物指南</h4>
